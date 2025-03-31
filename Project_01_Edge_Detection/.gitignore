@@ -1,0 +1,4 @@
+cv-env/
+*.ipynb_checkpoints/
+data/output/
+.DS_Store
