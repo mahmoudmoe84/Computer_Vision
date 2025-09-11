@@ -437,7 +437,7 @@ toml @ file:///tmp/build/80754af9/toml_1616166611790/work
 tomli @ file:///private/var/folders/sy/f16zz6x50xz3113nwtb9bvq00000gp/T/abs_90762ba4-f339-47e8-bd29-416854a59b233d27hku_/croots/recipe/tomli_1657175507767/work
 tomlkit @ file:///private/var/folders/sy/f16zz6x50xz3113nwtb9bvq00000gp/T/abs_5fgtm9if1m/croots/recipe/tomlkit_1658946891645/work
 toolz @ file:///tmp/build/80754af9/toolz_1636545406491/work
-torch==2.0.1
+torch==2.7.0
 torchaudio==2.0.2
 torchvision==0.15.2
 tornado==6.4.2
