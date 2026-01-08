@@ -472,7 +472,7 @@ webcolors==24.11.1
 webdriver-manager==4.0.1
 webencodings==0.5.1
 websocket-client==1.8.0
-Werkzeug==0.14.1
+Werkzeug==3.1.5
 whatthepatch @ file:///private/var/folders/sy/f16zz6x50xz3113nwtb9bvq00000gp/T/abs_0aabmq0ph3/croots/recipe/whatthepatch_1661795995892/work
 widgetsnbextension @ file:///opt/concourse/worker/volumes/live/8bad7157-f9ed-4ea5-5a30-5ca326558415/volume/widgetsnbextension_1645009368149/work
 wincertstore==0.2
