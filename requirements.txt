@@ -460,7 +460,7 @@ urllib3 @ file:///private/var/folders/sy/f16zz6x50xz3113nwtb9bvq00000gp/T/abs_19
 URLObject==2.4.3
 utils==1.0.1
 validators==0.22.0
-virtualenv==20.19.0
+virtualenv==20.36.1
 visions==0.7.5
 vqgan-jax @ git+https://github.com/patil-suraj/vqgan-jax.git@10ef240f8ace869e437f3c32d14898f61512db12
 w3lib @ file:///Users/ktietz/demo/mc3/conda-bld/w3lib_1629359764703/work
